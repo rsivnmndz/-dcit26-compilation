@@ -4,13 +4,13 @@ A compilation of React Native examples for the course DCIT 26 – Application De
 
 ## Snacks
 
-* https://snack.expo.dev/@rsivnmndz/Mendoza_Lab1
-* https://snack.expo.dev/@rsivnmndz/Mendoza_LAb2
-* https://snack.expo.dev/@rsivnmndz/Mendoza_Lab3
-* https://snack.expo.dev/@rsivnmndz/Mendoza_Lab4
-* https://snack.expo.dev/@rsivnmndz/Mendoza_Lab5
-* https://snack.expo.dev/@rsivnmndz/Mendoza_Lab6
-* https://snack.expo.dev/@rsivnmndz/Mendoza_Lab7
+* https://snack.expo.dev/@rsivnmndz/Mendoza_lab1
+* https://snack.expo.dev/@rsivnmndz/Mendoza_lab2
+* https://snack.expo.dev/@rsivnmndz/Mendoza_lab3
+* https://snack.expo.dev/@rsivnmndz/Mendoza_lab4
+* https://snack.expo.dev/@rsivnmndz/Mendoza_lab5
+* https://snack.expo.dev/@rsivnmndz/Mendoza_lab6
+* https://snack.expo.dev/@rsivnmndz/Mendoza_lab7
 
 ## Members (BSCS 3-5)
 
